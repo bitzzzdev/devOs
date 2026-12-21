@@ -1,3 +1,14 @@
+## ⚠️ Repository Moved to bitzzdev Organization
+
+This repository has been moved to the **bitzzdev organization**.
+
+**New location:** https://github.com/bitzzdev/devOs
+
+Please use the organization repository for all future work. This personal repository is kept for reference only.
+
+---
+
+
 # DEVos
 
 DEVos is an early native Linux pocket-server project for the Realme C11 2021 (RMX3231). It is not an Android ROM or launcher.
